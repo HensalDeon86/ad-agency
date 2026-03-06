@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 const allProjects = [
   { slug: 'aura-fintech', title: 'Aura Fintech', category: 'Digital Product', image: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=2564&auto=format&fit=crop' },
   { slug: 'verve-energy', title: 'Verve Energy', category: 'Brand Identity', image: 'https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=2670&auto=format&fit=crop' },
-  { slug: 'lumina-os', title: 'Lumina OS', category: 'Web Experience', image: 'https://images.unsplash.com/photo-1635322966219-b2866c1b333a?q=80&w=2522&auto=format&fit=crop' },
+  { slug: 'lumina-os', title: 'Lumina OS', category: 'Web Experience', image: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=2564&auto=format&fit=crop' },
   { slug: 'nova-ai', title: 'Nova AI', category: 'Creative Direction', image: 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=2520&auto=format&fit=crop' },
   { slug: 'strato', title: 'Strato Cloud', category: 'Web Engineering', image: 'https://images.unsplash.com/photo-1620121692029-d088224ddc74?q=80&w=2832&auto=format&fit=crop' },
   { slug: 'nexus', title: 'Nexus Health', category: 'UI/UX Design', image: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?q=80&w=2670&auto=format&fit=crop' }

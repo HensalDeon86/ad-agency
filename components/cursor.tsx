@@ -23,8 +23,8 @@ export function Cursor() {
       const target = e.target as HTMLElement;
       // Check if we are hovering over an interactive element
       if (
-        target.tagName.toLowerCase() === 'a' ||
-        target.tagName.toLowerCase() === 'button' ||
+        // target.tagName.toLowerCase() === 'a' ||
+        // target.tagName.toLowerCase() === 'button' ||
         target.closest('a') ||
         target.closest('button') ||
         target.classList.contains('cursor-hover')

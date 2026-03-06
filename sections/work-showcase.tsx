@@ -21,7 +21,7 @@ const projects = [
   {
     title: 'Lumina OS',
     category: 'Web Experience',
-    image: 'https://images.unsplash.com/photo-1635322966219-b2866c1b333a?q=80&w=2522&auto=format&fit=crop',
+    image: 'https://plus.unsplash.com/premium_photo-1687355994967-75a3aa445483?q=80&w=2522&auto=format&fit=crop',
     size: 'small',
   },
   {
